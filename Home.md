@@ -1,1 +1,3 @@
-Welcome to the Instapxs wiki!
+Welcome to the Instapx wiki!
+
+# Instapx Design Documents
