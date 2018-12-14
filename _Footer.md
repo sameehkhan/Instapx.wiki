@@ -1,0 +1,6 @@
+## [Instapx](https://github.com/sameehkhan/FullStack/wiki)
++ [Schema](schema)
++ [Sample State](https://github.com/sameehkhan/FullStack/wiki/State-Shape)
++ [MVP List](https://github.com/sameehkhan/Instapx/wiki/MVP-List)
++ [Frontend Routes and Components](https://github.com/sameehkhan/Instapx/wiki/Frontend-Routes-and-Components)
++ [Backend Routes](https://github.com/sameehkhan/Instapx/wiki/Backend-Routes)
